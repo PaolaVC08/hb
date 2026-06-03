@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz Cumpleaños!</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="welcome-screen" class="welcome-screen">
+        <div class="welcome-content">
+            <h1>¡Feliz Cumpleaños! </h1>
+            <p>Tienes un regalo especial esperándote...</p>
+            <button id="open-gift-btn" class="btn-open-gift">Abrir Regalo</button>
+        </div>
+    </div>
+
+    <div id="main-section" class="main-section hidden">
+        
+        <div id="instruction-msg" class="instruction-msg">Haz clic en el micrófono para empezar</div>
+
+<!-- Contenedor del Pastel Corregido -->
+        <div class="cake-container">
+            <!-- La vela ahora vive físicamente arriba del pastel -->
+            <div class="candle-wrapper">
+                <div class="candle"></div>
+                <div class="flame"></div>
+            </div>
+
+            <!-- Pastel en orden lógico: la capa chica (3) arriba de la grande (1) -->
+            <div class="cake">
+                <div class="cake-layer layer3"></div>
+                <div class="cake-layer layer2"></div>
+                <div class="cake-layer layer1"></div>
+            </div>
+
+            <!-- El plato va al final para que se renderice abajo de todo -->
+            <div class="plate"></div>
+        </div>
+        <div class="audio-controls">
+            <button id="microphone-btn" class="btn-microphone" title="Activar micrófono">
+                <i class="fa-solid fa-microphone"></i>
+            </button>
+            
+            <button id="replay-btn" class="btn-replay hidden" title="Volver a escuchar">
+                <i class="fa-solid fa-rotate-right"></i>
+            </button>
+        </div>
+
+        <div id="letter-container" class="letter-container hidden">
+            <div class="letter">
+                <h2>¡Felicidadessssss!</h2>
+                <p>Espero te haya gustado el pequeño detalle. ¡Que tengas un año lleno de momentos inolvidables y mucha felicidad!</p>
+                <p>Con cariño,<br>tu onechan </p>
+            </div>
+        </div>
+    </div>
+
+    <div id="fireworks-container" class="fireworks-container"></div>
+    <audio id="birthday-music" src="musica.mp3"></audio>
+
+    <script src="app.js"></script>
+</body>
+</html>
